@@ -85,7 +85,6 @@ def update_task(ID, *description):
 
 	reset_and_write_data_from_scratch(tasks)
 
-# В этом варианте айди остаются старые
 def delete_task(ID):
 	tasks = load_data()
 	if int(ID) <= len(tasks):
